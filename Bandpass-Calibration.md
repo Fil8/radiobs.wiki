@@ -29,8 +29,8 @@ The frequency-dependent, baseline dependent gain can be factored into products o
     - Measures: Median value over all antennas and r.m.s. of the distribution
     - Over each antenna: running median of the distribution and r.m.s. from median.
 <p float="left">
-  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="480" />
-  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="480" />
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="350" />
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="350" />
 </p>
     
 ### Visibility based DQA
@@ -38,11 +38,13 @@ The frequency-dependent, baseline dependent gain can be factored into products o
     - Expected: circular distribution centred at $Re=S_\nu\,\mathrm{(bpcal)}$ & $Im = 0$
     - Measures: centroid,r.m.s. and asymmetry of the distribution.
 <p float="left">
-  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="480" /><img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="480" />
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="350" />
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="350" />
 </p>
 - Plots: Amplitude of corrected visibilities vs distance in uv-wavelengths. 
      - Expected: smooth 2D polynomial with median $= S_\nu\,\mathrm{(bpcal)}$
      - Measures: deviation from fit of expected 2D distribution.
 <p float="left">
-  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="480" /><img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="480" />
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="350" />
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="350" />
 </p>
