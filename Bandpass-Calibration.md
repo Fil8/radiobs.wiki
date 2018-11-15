@@ -1,5 +1,3 @@
-# Bandpass calibration
-
 ## Definition
 
 Bandpass calibration compensates for the change of gain with frequency. To handle changes of antenna gain with frequency, we can consider the baseline-based complex gain to be a function of frequency $G_{ij}(\nu)$: 
