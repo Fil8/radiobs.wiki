@@ -1,6 +1,6 @@
-### Bandpass calibration
+# Bandpass calibration
 
-**Definition**
+## Definition
 
 Bandpass calibration compensates for the change of gain with frequency. To handle changes of antenna gain with frequency, we can consider the baseline-based complex gain to be a function of frequency $G_{ij}(\nu)$: 
 
@@ -10,7 +10,7 @@ $$
 
 where $\widetilde{V_{ij}(\nu_k)}$ is the observed visibility and $V_{ij}(\nu_k)$ is the correct visibility.
 
-**Calibration procedure**
+## Calibration procedure
 
 The relative frequency response of the set of frequency channels can be determined by observing a strong calibrator source for sufficient time to reach the required accuracy.
 
@@ -22,20 +22,27 @@ The relative frequency response of the set of frequency channels can be determin
 
 The frequency-dependent, baseline dependent gain can be factored into products of antenna-based gains, so that the set of baseline-dependent bandpasses can be [[converted into antenna-based bandpass amplitude and phase calibrations|antenna-based-gains]].
 
-**Data Quality Assessment**
-- Antenna based DQA
-    - Plots: Amplitude and phase of the gains of the bandpass calibrator vs channel
-<p float="left">
-  <img src=""https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="350" />
-  <img src=""https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="350" />
-</p>
+## Data Quality Assessment
+### Antenna based DQA
+- Plots: Amplitude and phase of the gains of the bandpass calibrator vs channel
     - Expected: smooth polynomial over frequency.
     - Measures: Median value over all antennas and r.m.s. of the distribution
     - Over each antenna: running median of the distribution and r.m.s. from median.
-
-- Visibility based DQA
-    - Plots: Imaginary vs Real part of corrected visibilities of bandpass calibrator
-
-
+<p float="left">
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="480" />
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="480" />
+</p>
+    
+### Visibility based DQA
+- Plots: Imaginary vs Real part of corrected visibilities of bandpass calibrator
     - Expected: circular distribution centred at $Re=S_\nu\,\mathrm{(bpcal)}$ & $Im = 0$
-    - Measures: centroid and r.m.s. and deviation from 2D expected distribution
+    - Measures: centroid,r.m.s. and asymmetry of the distribution.
+<p float="left">
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="480" /><img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="480" />
+</p>
+- Plots: Amplitude of corrected visibilities vs distance in uv-wavelengths. 
+     - Expected: smooth 2D polynomial with median $= S_\nu\,\mathrm{(bpcal)}$
+     - Measures: deviation from fit of expected 2D distribution.
+<p float="left">
+  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="480" /><img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="480" />
+</p>
