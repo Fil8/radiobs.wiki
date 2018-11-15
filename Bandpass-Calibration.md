@@ -25,8 +25,10 @@ The frequency-dependent, baseline dependent gain can be factored into products o
 **Data Quality Assessment**
 - Antenna based DQA
     - Plots: Amplitude and phase of the gains of the bandpass calibrator vs channel
-
-
+<p float="left">
+  <img src=""https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="350" />
+  <img src=""https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="350" />
+</p>
     - Expected: smooth polynomial over frequency.
     - Measures: Median value over all antennas and r.m.s. of the distribution
     - Over each antenna: running median of the distribution and r.m.s. from median.
