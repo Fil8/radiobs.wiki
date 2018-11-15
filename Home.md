@@ -4,4 +4,4 @@ This is a wiki of various useful information about radio interferometry.
 
 [[Cross-Calibration]]
 
-   - [[Bandpass calibration| Bandpass]]
+   - [[Bandpass calibration|Bandpass Calibration]]
