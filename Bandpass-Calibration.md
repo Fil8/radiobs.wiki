@@ -30,9 +30,10 @@ The frequency-dependent, baseline dependent gain can be factored into products o
     
     - The images show an example of 3 bad-calibrated gains (light points) and 1 good calibration (dark red points).
     - Expected: smooth polynomial over frequency, as in A34.
-    - DQA Stats: 
-        - Median value over all antennas and r.m.s. of the distribution
-        - Over each antenna: running median of the distribution and r.m.s. from median.
+
+- DQA Stats: 
+  - Median value over all antennas and r.m.s. of the distribution
+  - Over each antenna: running median of the distribution and r.m.s. from median.
     
 ### Visibility based DQA
 - Plots: Imaginary vs Real part of corrected visibilities of bandpass calibrator
@@ -40,13 +41,15 @@ The frequency-dependent, baseline dependent gain can be factored into products o
     <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="300" />
     <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="300" />
     - Expected: circular distribution centred at $Re=S_\nu\,\mathrm{(bpcal)}$ & $Im = 0$
-    - DQA Stats: 
-        - Centroid,r.m.s. and asymmetry of the distribution.
+
+- DQA Stats: 
+  - Centroid,r.m.s. and asymmetry of the distribution.
 
 
 - Plots: Amplitude of corrected visibilities vs distance in uv-wavelengths. 
     <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="300" />
     <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="300" />
      - Expected: smooth 2D polynomial with median $= S_\nu\,\mathrm{(bpcal)}$
-     - DQA Stats: 
-        - deviation from fit of expected 2D distribution.
+
+- DQA Stats: 
+  - deviation from fit of expected 2D distribution.
