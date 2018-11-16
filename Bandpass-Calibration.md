@@ -22,27 +22,31 @@ The frequency-dependent, baseline dependent gain can be factored into products o
 
 ## Data Quality Assessment
 ### Antenna based DQA
-- Plots: Amplitude and phase of the gains of the bandpass calibrator vs channel
+- Plots: 
+    - Amplitude and phase of the gains of the bandpass calibrator vs channel
     
-    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="350" />
-    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="350" />
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="300" />
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="300" />
     
-    - Expected: smooth polynomial over frequency.
-    - Measures: Median value over all antennas and r.m.s. of the distribution
-    - Over each antenna: running median of the distribution and r.m.s. from median.
+    - The images show an example of 3 bad-calibrated gains (light points) and 1 good calibration (dark red points).
+    - Expected: smooth polynomial over frequency, as in A34.
+    - DQA Stats: 
+        - Median value over all antennas and r.m.s. of the distribution
+        - Over each antenna: running median of the distribution and r.m.s. from median.
     
 ### Visibility based DQA
 - Plots: Imaginary vs Real part of corrected visibilities of bandpass calibrator
+
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="300" />
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="300" />
     - Expected: circular distribution centred at $Re=S_\nu\,\mathrm{(bpcal)}$ & $Im = 0$
-    - Measures: centroid,r.m.s. and asymmetry of the distribution.
-<p float="left">
-  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="350" />
-  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="350" />
-</p>
+    - DQA Stats: 
+        - Centroid,r.m.s. and asymmetry of the distribution.
+
+
 - Plots: Amplitude of corrected visibilities vs distance in uv-wavelengths. 
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="300" />
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="300" />
      - Expected: smooth 2D polynomial with median $= S_\nu\,\mathrm{(bpcal)}$
-     - Measures: deviation from fit of expected 2D distribution.
-<p float="left">
-  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="350" />
-  <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="350" />
-</p>
+     - DQA Stats: 
+        - deviation from fit of expected 2D distribution.
