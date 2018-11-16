@@ -53,3 +53,6 @@ The frequency-dependent, baseline dependent gain can be factored into products o
 
 - DQA Stats: 
   - deviation from fit of expected 2D distribution.
+
+
+
