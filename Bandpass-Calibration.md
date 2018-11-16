@@ -38,18 +38,17 @@ The frequency-dependent, baseline dependent gain can be factored into products o
 ### Visibility based DQA
 - Plots: Imaginary vs Real part of corrected visibilities of bandpass calibrator
 
-    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="300" />
-    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="300" />
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_reim_corrxx.png" width="300" />
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_reim_corryy.png" width="300" />
     - Expected: circular distribution centred at $Re=S_\nu\,\mathrm{(bpcal)}$ & $Im = 0$
 
 - DQA Stats: 
   - Centroid,r.m.s. and asymmetry of the distribution.
 
-
 - Plots: Amplitude of corrected visibilities vs distance in uv-wavelengths. 
-    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_amp.png" width="300" />
-    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_bandpass_phase.png" width="300" />
-     - Expected: smooth 2D polynomial with median $= S_\nu\,\mathrm{(bpcal)}$
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_amp_uvwave.png" width="300" />
+    <img src="https://github.com/Fil8/radiobs/wiki/images/cross_cal/bpcal_phase_uvwave.png" width="300" />
+    - Expected: smooth 2D polynomial with median $= S_\nu\,\mathrm{(bpcal)}$
 
 - DQA Stats: 
   - deviation from fit of expected 2D distribution.
