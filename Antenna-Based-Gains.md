@@ -32,12 +32,12 @@ which can easily be **solved for** $a_i$ **and** $\phi_i$ **for all N antennas**
 
 **Data quality assessment**
 
-An important step in calibrating and editing the data is to check the validity of the _assumption that the complex gain of the observations ca be approximated by antenna-based solutions, for each antenna, frequency and polarization_. 
+An important step in calibrating and editing the data is to check the validity of the _assumption that the complex gain of the observations can be approximated by antenna-based solutions, for each antenna, frequency and polarization_. 
 
 The last equations of the previous paragraph define the amplitude and phase fo the closure errors $a_{ij}$ and $\phi_{ij}$, i.e. the residual amplitudes and phases for each baseline, averaged over the scan, which (if applied to the true visibility function after applicaiton of the best antenna based gain) would reproduce the observed visibility function. 
 
-For most arrays, **amplitude closure errors should be less than $2\%$, and phase closure errors should be less than $2^\circ$**. 
-- If several baselines show significant, constant closure errors using different calibrator sources, then $g_{ij} is different from unity and closure correction should be applied to all of the visibility measurements. 
+For most arrays, **amplitude closure errors should be less than $2$%, and phase closure errors should be less than $2^\circ$**. 
+- If several baselines show significant, constant closure errors using different calibrator sources, then $g_{ij}$ is different from unity and closure correction should be applied to all of the visibility measurements. 
 - If all of the large closure errors are associated with baselines to one antenna, that antenna may be malfuctioning and further inspection is needed.
 
  
