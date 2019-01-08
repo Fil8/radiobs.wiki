@@ -11,7 +11,7 @@ This relation holds for **isolated components moving away from the radio core**,
 Given $l$ the lenght of each jet, the observed lenghts of the jet and of the counter-jets are $l_a\propto lD_a$ and $l_r\propto lD_r$. The thickness of the jet remains unvaried: $s=s_a=s_r$. Consequently, the surface brightness of the jet and counter-jet is:
 
 $$
-B_{a,r}(\nu_0) = \frac{S(\nu_0)}{lD_{a,r}}s = \frac{P(\nu_0)}{4\pid^2ls} D_{a,r}^{2+\alpha}
+B_{a,r}(\nu_0) = \frac{S(\nu_0)}{lD_{a,r}}s = \frac{P(\nu_0)}{4\pi d^2 l s} D_{a,r}^{2+\alpha}
 $$
 
 consequently, the **between the surface brightness of the jet and of the counter jet** is given by:
