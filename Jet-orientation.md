@@ -20,5 +20,5 @@ $$
 \frac{B_a}{B_r} = R_B = \big(\frac{D_a}{D_r})^{2+\alpha} = \big(\frac{1+\beta\cos\theta_0}{1-\beta\cos\theta_0}\big)^{2+\alpha}
 $$
 
-**R_B increases** for **big $\gamma$** and **small $\theta_0**.  
+**R_B increases** for **big $\gamma$** and **small $\theta_0$**.  
 
