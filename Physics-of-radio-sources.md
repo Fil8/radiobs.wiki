@@ -48,7 +48,7 @@ Fitting the spectral data to the numerically computed CI spectrum, one can measu
 	\epsilon_{\rm break}	 = \frac{1}{c_1B^2_\perp(t-t_0)}
 \end{equation} 
 
-A more detailed model of the evolution of the radio AGN assumes that at the time $t_{\rm CI}$ the power supply from the nucleus is switched-off. After that, a new phase of duration $t_{\rm OFF}$ begins (i.e. the {\em dying phase} of the AGN), so that $\tau_{\rm start}=t_{\rm CI} + t_{\rm OFF}$. A new break frequency $\nu_{\rm break, high}$ appears beyond which the radiation spectrum drops exponentially.
+A more detailed model of the evolution of the radio AGN assumes that at the time $t_{\rm CI}$ the power supply from the nucleus is switched-off. After that, a new phase of duration $t_{\rm OFF}$ begins (i.e. the _dying phase_ of the AGN), so that $\tau_{\rm start}=t_{\rm CI} + t_{\rm OFF}$. A new break frequency $\nu_{\rm break, high}$ appears beyond which the radiation spectrum drops exponentially.
 
 \begin{equation}
 	\nu_{\rm break, high} = \nu_{\rm break}\bigg(\frac{t_s}{t_{\rm OFF}}\bigg)^2
