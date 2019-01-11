@@ -24,14 +24,13 @@ $$
 
 ## Spectral index ($\delta$) & injection index ($\alpha_{\rm inj}$)
 
-We assume that the evolution of a radio AGN can be well described by a _continuous injection model_ (CI model), where the radio lobes are continuously replenished by a constant flow of relativistic particles with a _power law energy distribution, with exponent $\delta$_. This method assumes that the radiative energy losses are dominant with respect to adiabatic losses, so that the synchrotron energy losses are statistically the same for all electrons. Under these assumptions, the **total SED of a radio AGN** has a standard shape with **injection index**: 
+We assume that the evolution of a radio AGN can be well described by a _Continuous Injection model_ (CI model), where the radio lobes are continuously replenished by a constant flow of relativistic particles with a _power law energy distribution, with exponent $\delta$_. This method assumes that the radiative energy losses are dominant with respect to adiabatic losses, so that the synchrotron energy losses are statistically the same for all electrons. Under these assumptions, the **total SED of a radio AGN** has a standard shape with **injection index**: 
 
 $$
 \alpha_{\rm inj}=\frac{\delta -1}{2}
 $$ 
 
-below a critical frequency $\nu_{\break}$ and $\alpha_{\rm high}=\alpha_{\rm inj}+0.5$ for $\nu \gtrsim\nu_{\rm break}$. Analogously, the 
-**total SED of a radio AGN**, under the assumptions of the CI model, **results in the combination of two power laws**. The _low-energy power law spectral index is $\delta$_, while _above_ $\epsilon_{\rm break}$ _the high energy power-law index is $\delta+1$_. 
+below a critical frequency $\nu_{\rm break}$ and $\alpha_{\rm high}=\alpha_{\rm inj}+0.5$ for $\nu \gtrsim\nu_{\rm break}$. Analogously, the **total SED of a radio AGN**, under the assumptions of the CI model, **results in the combination of two power laws**. The _low-energy power law spectral index is $\delta$_, while _above_ $\epsilon_{\rm break}$ _the high energy power-law index is $\delta+1$_. 
 
 $$
 \delta = 2\alpha_{\rm inj} + 1
