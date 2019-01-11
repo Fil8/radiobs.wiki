@@ -55,6 +55,7 @@ A more detailed model of the evolution of the radio AGN assumes that at the time
 \end{equation}
 
 The synchrotron model continuous injection plus off time is described by four parameters:
+	
 	1. 	$\alpha_{\rm inj}$: injection spectral index
 	2.	$\nu_{\rm break}$: lowest break frequency
 	3.	$t_{\rm OFF}/\tau_{\rm start}$: the dying to total source age ratio
