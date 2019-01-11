@@ -30,7 +30,7 @@ $$
 \alpha_{\rm inj}=\frac{\delta -1}{2}
 $$ 
 
-below a critical frequency $\nu_{\rm break}$ and $\alpha_{\rm high}=\alpha_{\rm inj}+0.5$ for $\nu \gtrsim\nu_{\rm break}$. Analogously, the **total SED of a radio AGN**, under the assumptions of the CI model, **results in the combination of two power laws**. The _low-energy power law spectral index is $\delta$_, while _above_ $\epsilon_{\rm break}$ _the high energy power-law index is $\delta+1$_. 
+below a critical frequency $\nu_{\rm break}$ and $\alpha_{\rm high}=\alpha_{\rm inj}+0.5$ for $\nu \grtsim \nu_{\rm break}$. Analogously, the **total SED of a radio AGN**, under the assumptions of the CI model, **results in the combination of two power laws**. The _low-energy power law spectral index is $\delta$_, while _above_ $\epsilon_{\rm break}$ _the high energy power-law index is $\delta+1$_. 
 
 $$
 \delta = 2\alpha_{\rm inj} + 1
