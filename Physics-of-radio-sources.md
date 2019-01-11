@@ -22,7 +22,7 @@ $$
 
 **R_B increases** for **big $\gamma$** and **small $\theta_0$**.  
 
-## Spectral index ($\delta$) & injection index ($\alpha_{\rm inj}$)
+## Synchrotron radiation
 
 We assume that the evolution of a radio AGN can be well described by a _Continuous Injection model_ (CI model), where the radio lobes are continuously replenished by a constant flow of relativistic particles with a _power law energy distribution, with exponent $\delta$_. This method assumes that the radiative energy losses are dominant with respect to adiabatic losses, so that the synchrotron energy losses are statistically the same for all electrons. Under these assumptions, the **total SED of a radio AGN** has a standard shape with **injection index**: 
 
@@ -59,3 +59,9 @@ The synchrotron model continuous injection plus off time is described by four pa
 	2	$\nu_{\rm break}$: lowest break frequency
 	3	$t_{\rm OFF}/\tau_{\rm start}$: the dying to total source age ratio
 	4	${\rm norm}$: the flux normalisation
+
+Differently that what occurs in processes of _bremsstrahlung_ and _adiabatic losses_, the **spectrum of synchtrotron radiaton does change its shape with time**. At each time $t$, there exists an energy $\epsilon_{\rm break}$ such that below this energy the spectrum keeps its original shape, while above this energy there is a rapid cutoff. 
+
+The spectrum of synchrotron electrons ($N(\epsilon)d\epsilon$ varies because with time the number of electrons with energy ($\epsilon\pmd\epsilon$) decreases since some electrons lose energy, and this loss is not fully replenished by the electrons at higher energies.
+
+
