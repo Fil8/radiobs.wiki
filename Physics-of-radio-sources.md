@@ -48,16 +48,14 @@ Fitting the spectral data to the numerically computed CI spectrum, one can measu
 	\epsilon_{\rm break}	 = \frac{1}{c_1B^2_\perp(t-t_0)}
 \end{equation} 
 
-A more detailed model of the evolution of the radio AGN assumes that at the time $t_{\rm CI}$ the power supply from the nucleus is switched-off. After that, a new phase of duration $t_{\rm OFF}$ begins (\ie\ the {\em dying phase} of the AGN), so that $\tau_{\rm start}=t_{\rm CI} + t_{\rm OFF}$. A new break frequency $\nu_{\rm break,\, high}$ appears beyond which the radiation spectrum drops exponentially.
+A more detailed model of the evolution of the radio AGN assumes that at the time $t_{\rm CI}$ the power supply from the nucleus is switched-off. After that, a new phase of duration $t_{\rm OFF}$ begins (i.e. the {\em dying phase} of the AGN), so that $\tau_{\rm start}=t_{\rm CI} + t_{\rm OFF}$. A new break frequency $\nu_{\rm break, high}$ appears beyond which the radiation spectrum drops exponentially.
 
 \begin{equation}
-	\nu_{\rm break,\, high} = \nu_{\rm break}\bigg(\frac{t_s}{t_{\rm OFF}}\bigg)^2
+	\nu_{\rm break, high} = \nu_{\rm break}\bigg(\frac{t_s}{t_{\rm OFF}}\bigg)^2
 \end{equation}
 
 The synchrotron model continuous injection plus off time is described by four parameters:
-\begin{enumerate}
-	\item $\alpha_{\rm inj}$: injection spectral index
-	\item $\nu_{\rm break}$: lowest break frequency
-	\item $t_{\rm OFF}/\tau_{\rm start}$: the dying to total source age ratio
-	\item ${\rm norm}$: the flux normalisation
-\end{enumerate}
+	1 	$\alpha_{\rm inj}$: injection spectral index
+	2	$\nu_{\rm break}$: lowest break frequency
+	3	$t_{\rm OFF}/\tau_{\rm start}$: the dying to total source age ratio
+	4	${\rm norm}$: the flux normalisation
