@@ -24,17 +24,23 @@ $$
 
 ## Synchrotron radiation
 
-We assume that the evolution of a radio AGN can be well described by a _Continuous Injection model_ (CI model), where the radio lobes are continuously replenished by a constant flow of relativistic particles with a _power law energy distribution, with exponent $\delta$_. This method assumes that the radiative energy losses are dominant with respect to adiabatic losses, so that the synchrotron energy losses are statistically the same for all electrons. Under these assumptions, the **total SED of a radio AGN** has a standard shape with **injection index**: 
+We assume that the evolution of a radio AGN can be well described by a _Continuous Injection model_ (CI model), where the radio lobes are continuously replenished by a constant flow of relativistic particles with a _power law energy distribution, with exponent $\delta$_.
+
+- energy spectrum of injected particles: $N(\epsilon)\propto\epsilon^-\delta$
+- total radiation spectrum of source: power law with spectral index \alpha_{\rm inj}=\frac{\delta -1}{2}
+
+This method assumes that the radiative energy losses are dominant with respect to adiabatic losses, so that the synchrotron energy losses are statistically the same for all electrons. Under these assumptions, the **total SED of a radio AGN** has a standard shape with **injection index**: 
 
 $$
 \alpha_{\rm inj}=\frac{\delta -1}{2}
 $$ 
 
-below a critical frequency $\nu_{\rm break}$ and $\alpha_{\rm high}=\alpha_{\rm inj}+0.5$ for $\nu \gtrsim \nu_{\rm break}$. Analogously, the **total SED of a radio AGN**, under the assumptions of the CI model, **results in the combination of two power laws**. The _low-energy power law spectral index is $\delta$_, while _above_ $\epsilon_{\rm break}$ _the high energy power-law index is $\delta+1$_. 
+below a critical frequency $\nu_{\rm break}$ and $\alpha_{\rm high}=\alpha_{\rm inj}+0.5$ for $\nu \grtsim \nu_{\rm break}$. Analogously, the **total SED of a radio AGN**, under the assumptions of the CI model, **results in the combination of two power laws**. The _low-energy power law spectral index is $\delta$_, while _above_ $\epsilon_{\rm break}$ _the high energy power-law index is $\delta+1$_.  The spectrum of synchrotron electrons ($N(\epsilon)d\epsilon$ varies because with time the number of electrons with energy ($\epsilon\pm d\epsilon$) decreases since some electrons lose energy, and this loss is not fully replenished by the electrons at higher energies.
 
 $$
 \delta = 2\alpha_{\rm inj} + 1
 $$
+
 
 If there is no expansion and the magnetic field is constant, the frequency $\nu_{\rm break}$ (in GHz) depends on the elapsed time since the triggering of the source $\tau_{\rm syn} = \tau_{\rm start}$ (in Myrs) as:
 
@@ -48,7 +54,7 @@ Fitting the spectral data to the numerically computed CI spectrum, one can measu
 	\epsilon_{\rm break}	 = \frac{1}{c_1B^2_\perp(t-t_0)}
 \end{equation} 
 
-A more detailed model of the evolution of the radio AGN assumes that at the time $t_{\rm CI}$ the power supply from the nucleus is switched-off. After that, a new phase of duration $t_{\rm OFF}$ begins (i.e. the _dying phase_ of the AGN), so that $\tau_{\rm start}=t_{\rm CI} + t_{\rm OFF}$. A new break frequency $\nu_{\rm break, high}$ appears beyond which the radiation spectrum drops exponentially.
+A more detailed model of the evolution of the radio AGN assumes that at the time $t_{\rm CI}$ the power supply from the nucleus is switched-off. After that, a new phase of duration $t_{\rm OFF}$ begins (i.e. the _dying phase_ of the AGN), so that $\tau_{\rm start}=t_{\rm CI} + t_{\rm OFF}$. A new break frequency $\nu_{\rm break, high}$ appears beyond which the radiation spectrum drops exponentially. **If there is no turn off, then the model of CI-Off coincides with the model CI, and $\nu_{\rm break} == \nu_{\rm high,break}$ then there is only one break frequency**
 
 \begin{equation}
 	\nu_{\rm break, high} = \nu_{\rm break}\bigg(\frac{t_s}{t_{\rm OFF}}\bigg)^2
@@ -62,7 +68,5 @@ The synchrotron model continuous injection plus off time is described by four pa
 	- ${\rm norm}$: the flux normalisation
 
 Differently that what occurs in processes of _bremsstrahlung_ and _adiabatic losses_, the **spectrum of synchtrotron radiaton does change its shape with time**. At each time $t$, there exists an energy $\epsilon_{\rm break}$ such that below this energy the spectrum keeps its original shape, while above this energy there is a rapid cutoff. 
-
-The spectrum of synchrotron electrons ($N(\epsilon)d\epsilon$ varies because with time the number of electrons with energy ($\epsilon\pm d\epsilon$) decreases since some electrons lose energy, and this loss is not fully replenished by the electrons at higher energies.
 
 
