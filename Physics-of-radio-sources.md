@@ -127,4 +127,4 @@ Defining a characteristic lobe speed in this way has previously been used by two
 
 
 
-&copy; <sub> (Harwood et al., 2013)[http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2013MNRAS.435.3353H&link_type=ARTICLE] </sub>(
+&copy; <sub> <a href="http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2013MNRAS.435.3353H&link_type=ARTICLE">Harwood et al. 2013</a> </sub>
