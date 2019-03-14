@@ -24,7 +24,7 @@ consequently, the **between the surface brightness of the jet and of the counter
 
 ***
 
-## Spectral ageing from spectra of synchrotron radiation 
+## Spectral ageing 
 
 We assume that the evolution of a radio AGN can be well described by a _Continuous Injection model_ (CI model), where the radio lobes are continuously replenished by a constant flow of relativistic particles with a _power law energy distribution, with exponent $\delta$_.
 
