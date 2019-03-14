@@ -63,8 +63,11 @@ A more detailed model of the evolution of the radio AGN assumes that at the time
 The synchrotron model continuous injection plus off time is described by four parameters:
 	
 $\alpha_{\rm inj}$: injection spectral index
+
 $\nu_{\rm break}$: lowest break frequency
+
 $t_{\rm OFF}/\tau_{\rm start}$: the dying to total source age ratio
+
 ${\rm norm}$: the flux normalisation
 
 Differently that what occurs in processes of _bremsstrahlung_ and _adiabatic losses_, the **spectrum of synchtrotron radiaton does change its shape with time**. At each time $t$, there exists an energy $\epsilon_{\rm break}$ such that below this energy the spectrum keeps its original shape, while above this energy there is a rapid cutoff. 
