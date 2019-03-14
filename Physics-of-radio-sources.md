@@ -22,6 +22,8 @@ $$
 
 **R_B increases** for **big $\gamma$** and **small $\theta_0$**.  
 
+***
+
 ## Synchrotron radiation
 
 We assume that the evolution of a radio AGN can be well described by a _Continuous Injection model_ (CI model), where the radio lobes are continuously replenished by a constant flow of relativistic particles with a _power law energy distribution, with exponent $\delta$_.
@@ -72,4 +74,57 @@ ${\rm norm}$: the flux normalisation
 
 Differently that what occurs in processes of _bremsstrahlung_ and _adiabatic losses_, the **spectrum of synchtrotron radiaton does change its shape with time**. At each time $t$, there exists an energy $\epsilon_{\rm break}$ such that below this energy the spectrum keeps its original shape, while above this energy there is a rapid cutoff. 
 
+***
 
+## Spectral ageing
+
+Powerful _Fanaroff & Riley (1974)_ class II (FR-II) radio galaxies (with which this paper is concerned) broadly consist of three large-scale components: jets, lobes and hotspots. Collimated jets are the primary transport mechanism of material from the central AGN out to large distances in the form of a fluid flow. In FR-II galaxies, this material remains relativistic until terminating in a strong shock resulting in a region of high luminosity through synchrotron and inverse-Compton emission, known as the hotspot. As the hotspot advances through the external medium (_Burch 1977, 1979; Winter et al. 1980; Meisenheimer et al. 1989_), the previously accelerated regions of plasma are then constrained to form the characteristic lobes associated with FR-II radio galaxies.
+
+Determining the shape of the energy spectrum for an electronpopulation can often give important insights into the underlyingphysics of the radio source.
+
+A region producing synchrotron radiation in a fixed magnetic field will have energy losses which scales as _formula_; hence, in the absence of particle acceleration we expect preferential cooling of higher energy electrons leading to a steeper, more strongly curved spectrum in older regions of plasma
+
+**Models of spectral ageing**
+
+Two of the most widely used models of spectral ageing are those first proposed by Kardashev (1962) and Pacholczyk (1970) (the KP model) and by Jaffe & Perola (1973) (the JP model).
+
+Both assume a single injection electron energy distribution, thought to be generated at the termination point of the jet (the hotspot)
+
+At the point of acceleration, the electron population is initially assumed to take the form of a power law given by
+_equation 1_
+where N0 is a normalization factor and $\delta$ the power-law index of the initially injected electron energy distribution
+
+then subject to synchrotron losses as it propagates along the lobes potentially allowing the age and hence power of these outflows to be derived. 
+
+**KP vs. JP**
+
+for the KP model the pitch angle θ is assumed to be both isotropic and constant over the radiative lifetime of the electrons instead assumes that the pitch angle is only isotropic on short time-scales relative to the radiative lifetime
+_Equation 5_
+
+
+**The model depends from parameters**
+The dependency of spectral ageing on a number of assumptions (e.g. equipartition) and poorly constrained parameters (e.g. magnetic field strength) has historically called into question both its reliability as a measure of age (hence power) as well as the validity of the spectral age models as a whole (e.g. Eilek 1996; Eilek & Arendt 1996; Blundell & Rawlings 2001)
+
+**Injection index**
+
+In determining the spectral age of FR-II sources through the two most commonly used single injection JP and KP models, as well as the more complex Tribble model, a key assumption is made about the initial electron energy distribution and radiative losses. It is assumed that the initial distribution (equation 1) takes the form of a power law of index δ.
+
+then by extension the observable initial spectral energy distribution of these models given by αinj = 2δ + 1 should also take the form of a power law, the so-called injection index
+
+**jet inclination / brightness**
+
+_Scheuer (1995)_ proposes that assuming the brightest jet is observed in the approaching lobe, then for a source which is intrinsically symmetric the ratio of apparent lobe lengths, Q, is related to the viewing angle θ by
+
+_Equation 17_
+
+where va ≡ v/c (β of Scheuer 1995) is the lobe advance speed. From his sample of 43 sources, he finds a typical advance speed of only a few per cent the speed of light.
+
+
+**lobe speeds**
+
+Page 14
+Defining a characteristic lobe speed in this way has previously been used by two of the largest spectral ageing samples by Alexander & Leahy (1987) and Liu, Pooley & Riley (1992) allowing a direct comparison to be made to lobe speeds of similar FR-II sources.
+
+
+
+&copy; <sub> (Harwood et al., 2013)[http://adsabs.harvard.edu/cgi-bin/nph-data_query?bibcode=2013MNRAS.435.3353H&link_type=ARTICLE] </sub>(
