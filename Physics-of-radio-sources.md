@@ -10,21 +10,21 @@ This relation holds for **isolated components moving away from the radio core**,
 
 Given $l$ the lenght of each jet, the observed lenghts of the jet and of the counter-jets are $l_a\propto lD_a$ and $l_r\propto lD_r$. The thickness of the jet remains unvaried: $s=s_a=s_r$. Consequently, the surface brightness of the jet and counter-jet is:
 
-$$
+\begin{equation}
 B_{a,r}(\nu_0) = \frac{S(\nu_0)}{lD_{a,r}}s = \frac{P(\nu_0)}{4\pi d^2 l s} D_{a,r}^{2+\alpha}
-$$
+\end{equation}
 
 consequently, the **between the surface brightness of the jet and of the counter jet** is given by:
 
-$$
+\begin{equation}
 \frac{B_a}{B_r} = R_B = \big(\frac{D_a}{D_r})^{2+\alpha} = \big(\frac{1+\beta\cos\theta_0}{1-\beta\cos\theta_0}\big)^{2+\alpha}
-$$
+\end{equation}
 
 **R_B increases** for **big $\gamma$** and **small $\theta_0$**.  
 
 ***
 
-## Synchrotron radiation
+## Spectral ageing from spectra of synchrotron radiation 
 
 We assume that the evolution of a radio AGN can be well described by a _Continuous Injection model_ (CI model), where the radio lobes are continuously replenished by a constant flow of relativistic particles with a _power law energy distribution, with exponent $\delta$_.
 
@@ -33,15 +33,17 @@ We assume that the evolution of a radio AGN can be well described by a _Continuo
 
 This method assumes that the radiative energy losses are dominant with respect to adiabatic losses, so that the synchrotron energy losses are statistically the same for all electrons. Under these assumptions, the **total SED of a radio AGN** has a standard shape with **injection index**: 
 
-$$
+\begin{equation}
 \alpha_{\rm inj}=\frac{\delta -1}{2}
-$$ 
+\end{equation}
+ 
 
 below a critical frequency $\nu_{\rm break}$ and $\alpha_{\rm high}=\alpha_{\rm inj}+0.5$ for $\nu \geq  \nu_{\rm break}$. Analogously, the **total SED of a radio AGN**, under the assumptions of the CI model, **results in the combination of two power laws**. The _low-energy power law spectral index is $\delta$_, while _above_ $\epsilon_{\rm break}$ _the high energy power-law index is $\delta+1$_.  The spectrum of synchrotron electrons ($N(\epsilon)d\epsilon$ varies because with time the number of electrons with energy ($\epsilon\pm d\epsilon$) decreases since some electrons lose energy, and this loss is not fully replenished by the electrons at higher energies.
 
-$$
+\begin{equation}
 \delta = 2\alpha_{\rm inj} + 1
-$$
+\end{equation}
+
 
 
 If there is no expansion and the magnetic field is constant, the frequency $\nu_{\rm break}$ (in GHz) depends on the elapsed time since the triggering of the source $\tau_{\rm syn} = \tau_{\rm start}$ (in Myrs) as:
@@ -76,7 +78,7 @@ Differently that what occurs in processes of _bremsstrahlung_ and _adiabatic los
 
 ***
 
-## Spectral ageing
+## Notes on Spectral ageing
 
 Powerful _Fanaroff & Riley (1974)_ class II (FR-II) radio galaxies (with which this paper is concerned) broadly consist of three large-scale components: jets, lobes and hotspots. Collimated jets are the primary transport mechanism of material from the central AGN out to large distances in the form of a fluid flow. In FR-II galaxies, this material remains relativistic until terminating in a strong shock resulting in a region of high luminosity through synchrotron and inverse-Compton emission, known as the hotspot. As the hotspot advances through the external medium (_Burch 1977, 1979; Winter et al. 1980; Meisenheimer et al. 1989_), the previously accelerated regions of plasma are then constrained to form the characteristic lobes associated with FR-II radio galaxies.
 
