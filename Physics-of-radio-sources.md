@@ -54,7 +54,7 @@ Fitting the spectral data to the numerically computed CI spectrum, one can measu
 	\epsilon_{\rm break}	 = \frac{1}{c_1B^2_\perp(t-t_0)}
 \end{equation} 
 
-A more detailed model of the evolution of the radio AGN assumes that at the time $t_{\rm CI}$ the power supply from the nucleus is switched-off. After that, a new phase of duration $t_{\rm OFF}$ begins (i.e. the _dying phase_ of the AGN), so that $\tau_{\rm start}=t_{\rm CI} + t_{\rm OFF}$. A new break frequency $\nu_{\rm break, high}$ appears beyond which the radiation spectrum drops exponentially. **If there is no turn off, then the model of CI-Off coincides with the model CI, and $\nu_{\rm break} == \nu_{\rm high,break}$ then there is only one break frequency**
+A more detailed model of the evolution of the radio AGN assumes that at the time $t_{\rm CI}$ the power supply from the nucleus is switched-off. After that, a new phase of duration $t_{\rm OFF}$ begins (i.e. the _dying phase_ of the AGN), so that $\tau_{\rm start}=t_{\rm CI} + t_{\rm OFF}$. A new break frequency $\nu_{\rm break, high}$ appears beyond which the radiation spectrum drops exponentially. **If there is no turn off, then the model of CI-Off coincides with the model CI, and $\nu_{\rm break} = \nu_{\rm high,break}$ then there is only one break frequency**
 
 \begin{equation}
 	\nu_{\rm break, high} = \nu_{\rm break}\bigg(\frac{t_s}{t_{\rm OFF}}\bigg)^2
@@ -62,10 +62,10 @@ A more detailed model of the evolution of the radio AGN assumes that at the time
 
 The synchrotron model continuous injection plus off time is described by four parameters:
 	
-	- $\alpha_{\rm inj}$: injection spectral index
-	- $\nu_{\rm break}$: lowest break frequency
-	- $t_{\rm OFF}/\tau_{\rm start}$: the dying to total source age ratio
-	- ${\rm norm}$: the flux normalisation
+$\alpha_{\rm inj}$: injection spectral index
+$\nu_{\rm break}$: lowest break frequency
+$t_{\rm OFF}/\tau_{\rm start}$: the dying to total source age ratio
+${\rm norm}$: the flux normalisation
 
 Differently that what occurs in processes of _bremsstrahlung_ and _adiabatic losses_, the **spectrum of synchtrotron radiaton does change its shape with time**. At each time $t$, there exists an energy $\epsilon_{\rm break}$ such that below this energy the spectrum keeps its original shape, while above this energy there is a rapid cutoff. 
 
