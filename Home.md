@@ -13,4 +13,4 @@ This is a wiki of various useful information about radio interferometry.
    - [[The Beam]]
 
 [[Radio Astronomy]]
-   - [[Physics-of-radio-sources]]
+   - [[Physics of radio sources]]
