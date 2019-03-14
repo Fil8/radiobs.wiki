@@ -4,9 +4,8 @@
        - [[Antenna-based-gains]]
        - [[Delay-Calibration]]
        - [[Bandpass calibration|Bandpass Calibration]]
-
 - [[Radio telescopes]]
-   - [[The Beam]]
+  - [[The Beam]]
 
 [[Radio Astronomy]]
-   - [[Physics-of-radio-sources]]
+  - [[Physics-of-radio-sources]]
