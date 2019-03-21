@@ -1,6 +1,6 @@
 ## Jet orientation
 
-Let's assume that jet and counter-jet have same luminosity ($L$) and that are simultenaously ejected from the core in opposite directions given by $\cos\theta_0$. Because of doppler boosting, the flux of the approaching jet ($S_a$, _jet_) is higher than the flux of the receding get ($S_r$, _counter-jet_) for the factor:
+Let's assume that jet and counter-jet have same luminosity ($L$) and that are simultenaously ejected from the core in opposite directions given by $\cos\theta_0$. Because of doppler boosting, the flux of the approaching jet ($S_j$, _jet_) is higher than the flux of the receding get ($S_{cj}$, _counter-jet_) for the factor:
 
 $$
 \frac{S_a}{S_r} = \big(\frac{1+\beta\cos\theta_0}{1-\beta\cos\theta_0}\big)^{3+\alpha}
