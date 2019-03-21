@@ -3,7 +3,7 @@
 Let's assume that jet and counter-jet have same luminosity ($L$) and that are simultenaously ejected from the core in opposite directions given by $\cos\theta_0$. Because of doppler boosting, the flux of the approaching jet ($S_a$, _jet_) is higher than the flux of the receding get ($S_r$, _counter-jet_) for the factor:
 
 $$
-\frac{S_a}{S_r} = \big(\frac{1+\beta\cos\theta_0}{1-\beta\cos\theta_0}\big)^{3+\alpha}
+\frac{S_a}{S_r} = \big(\frac{1+\beta\cos\theta_0}{1-\beta\cos\theta_0}\big)^{2+\alpha}
 $$
 
 This relation holds for **isolated components moving away from the radio core**, such as _superluminal jets_, or _overall structure of the radio lobes_. For a typical **continuous jet/core/counter-jet structure** it is more appropirate to consider the _surface brightness_ of the plasma. 
