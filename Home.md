@@ -14,3 +14,4 @@ This is a wiki of different information about radio interferometry.
 
 [[Radio Astronomy]]
   - [[Physics of radio sources]]
+  - [[Radiative processes]]
