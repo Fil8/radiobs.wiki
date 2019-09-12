@@ -23,7 +23,7 @@ $$
 ***
 **Important constants**
 * $c = 2.99792458\times 10^8$ m s$^{-1} = 2.99792458\times 10^{10}$ cm s$^{-1}$ 
-* $h = 6.62607015\times 10^{−34}$ J s
+* $h = 6.62607015\times 10^{−34}$ J s $= 6.62607015\times 10^{−27} $ erg s
 * $k_B = 1.380649\times 10^{−23}$ J K$^{-1} = 1.380649\times 10^{−16}$ erg s$^{-1}$
 
 **Fundamental conversions**
