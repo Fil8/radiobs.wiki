@@ -31,7 +31,7 @@ If a source has angular size $\theta = 4.3'$ and a flux at $100$ MHz of $1.6\tim
 **Important constants**
 * $c = 2.99792458\times 10^8$ m s$^{-1} = 2.99792458\times 10^{10}$ cm s$^{-1}$ 
 * $h = 6.62607015\times 10^{−34}$ J s $= 6.62607015\times 10^{−27} $ erg s
-* $k_B = 1.380649\times 10^{−23}$ J K$^{-1} = 1.380649\times 10^{−16}$ erg s$^{-1}$
+* $k_B = 1.380649\times 10^{−23}$ J K$^{-1} = 1.380649\times 10^{−16}$ erg K$^{-1}$
 
 **Fundamental conversions**
 * $1$ Jy $= 10^{-26}$ W m$^{-2}$ Hz$^{-1} = 10^{-23}$ erg s$^{-1}$ cm$^{-2}$ Hz$^{-1}$		
