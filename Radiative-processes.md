@@ -1,4 +1,4 @@
-### Black Body
+## Black Body
 
 For a **black body**, Planck's law gives:
 
@@ -20,7 +20,7 @@ $$
 T_{b}=\frac{I_{\nu}c^2}{2k\nu^2}
 $$
 
----
+***
 **Important constants**
 * $c = 2.99792458\times 10^8$ m s$^{-1} = 2.99792458\times 10^{10}$ cm s$^{-1}$ 
 * $h = 6.62607015\times 10^{−34}$ J s
