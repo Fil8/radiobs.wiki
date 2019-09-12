@@ -1,6 +1,6 @@
 Welcome to the radiobs wiki!
 
-This is a wiki containing different information about radio astronomy.
+This is a wiki containing different information about radio astronomy and interferometry.
 
 [[Radio observations]]
 - [[Data reduction]]
