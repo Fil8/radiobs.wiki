@@ -25,7 +25,7 @@ If a source has angular size $\theta = 4.3'$ and a flux at $100$ MHz of $1.6\tim
 
 * the brightness is $I_\nu=F_\nu/\Delta\Omega$, where $\Delta\Omega=1.133\cdot BMAJ\cdot BMIN = 6.25\times 10^{-4}$ radians.
 * $I_\nu = 1.3\times 10^{-13}$ erg cm$^{-2}$ s$^{-1}$ Hz$^{-1}$ ster$^{-1}$
-* $T = \frac{I_{\nu}c^2}{2k\nu^2} = 4.2\times10^7$ K, since the Rayleigh-Jeans limit holds.
+* $T = \frac{F_\nu}{\Delta\Omega}\frac{c^2}{2k\nu^2}=  \frac{I_{\nu}c^2}{2k\nu^2} = 4.2\times10^7$ K, since the Rayleigh-Jeans limit holds.
 
 ***
 **Important constants**
